@@ -1,0 +1,11 @@
+venv/
+.venv/
+audio_segments/
+models/*.bin
+*.wav
+*.json
+build/
+bin/
+obj/
+*.pyc
+__pycache__/
